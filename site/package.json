@@ -18,7 +18,7 @@
     "@radix-ui/react-tabs": "^1.1.15",
     "@zane-chen/agents-are-thinking": "^0.1.5",
     "react": "^19.2.5",
-    "react-dom": "^19.2.8",
+    "react-dom": "^19.3.1",
     "react-zoom-pan-pinch": "^4.0.3",
     "shiki": "^4.0.2"
   },
@@ -27,7 +27,7 @@
     "@eslint/js": "^10.0.1",
     "@types/node": "^24.12.2",
     "@types/react": "^19.2.14",
-    "@types/react-dom": "^19.2.3",
+    "@types/react-dom": "^19.3.0",
     "@vitejs/plugin-react": "^6.0.1",
     "esbuild": "^0.28.0",
     "eslint": "^10.2.1",
